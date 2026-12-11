@@ -1,0 +1,9 @@
+{
+ "name": "Hna Finder",
+ "short_name": "Hna Finder",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1e3a8a",
+ "theme_color": "#1e3a8a"
+}
